@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: bpb-reverse-proxy
+    runtime: docker
+    plan: free
+    healthCheckPath: /__health
+    autoDeploy: true
